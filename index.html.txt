@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gobila Creations</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="assets/logo.png" class="logo">
+    <h1>Gobila Creations</h1>
+    <p>Video Editor & Motion Graphic Designer</p>
+
+    <a href="#portfolio" class="btn">View Portfolio</a>
+    <a href="https://wa.me/94783732626" class="btn2">Contact Me</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Welcome to Gobila Creations.
+        I specialize in professional video editing,
+        motion graphics, logo animation and creative visual storytelling.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+
+    <div class="cards">
+        <div class="card">Video Editing</div>
+        <div class="card">Motion Graphics</div>
+        <div class="card">Logo Animation</div>
+        <div class="card">YouTube Editing</div>
+        <div class="card">Social Media Reels</div>
+        <div class="card">Promo Videos</div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2>Portfolio</h2>
+
+    <div class="portfolio-grid">
+
+        <div class="project">
+            <img src="assets/projects/project1.jpg">
+            <h3>Project 1</h3>
+        </div>
+
+        <div class="project">
+            <img src="assets/projects/project2.jpg">
+            <h3>Project 2</h3>
+        </div>
+
+        <div class="project">
+            <img src="assets/projects/project3.jpg">
+            <h3>Project 3</h3>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <p>WhatsApp : 0783732626</p>
+
+    <a href="https://wa.me/94783732626" class="whatsapp">
+        Chat on WhatsApp
+    </a>
+</section>
+
+<footer>
+    © 2026 Gobila Creations
+</footer>
+
+</body>
+</html>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.logo{
+width:250px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:60px;
+color:white;
+}
+
+header p{
+color:#ff0000;
+font-size:24px;
+margin-bottom:30px;
+}
+
+.btn,.btn2{
+padding:12px 25px;
+margin:10px;
+text-decoration:none;
+border-radius:30px;
+}
+
+.btn{
+background:#ff0000;
+color:white;
+}
+
+.btn2{
+border:2px solid #ff0000;
+color:white;
+}
+
+section{
+padding:80px 10%;
+}
+
+h2{
+color:#ff0000;
+margin-bottom:30px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:10px;
+text-align:center;
+}
+
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+
+.project{
+background:#111;
+padding:15px;
+border-radius:10px;
+}
+
+.project img{
+width:100%;
+border-radius:10px;
+}
+
+.whatsapp{
+display:inline-block;
+background:#25D366;
+padding:12px 25px;
+color:white;
+text-decoration:none;
+border-radius:30px;
+margin-top:20px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+}
+gobila-creations/
+
+index.html
+style.css
+
+assets/
+│
+├── logo.png
+│
+└── projects/
+    ├── project1.jpg
+    ├── project2.jpg
+    ├── project3.jpg
